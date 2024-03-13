@@ -1,12 +1,12 @@
 Starting from lbr.py 1.04 version perf-tools supports getting i-mix stats for user-defined instructions by passing **LBR_IMIX** env variable to do.py run.  
 
 For example, running:  
-`$ **LBR_IMIX='jz jnz and'** ./do.py profile -pm 100 -a './CLTRAMP3D 12'`  
+`$ LBR_IMIX='jz jnz and' ./do.py profile -pm 100 -a './CLTRAMP3D 12'`  
 will dump all stats in a *info.log file, including the user-defined instructions.  
 
 For example, the *info.log file from above will include the defined instructions in the Global stats section:  
 
-"    Global stats:  
+```Global stats:  
 perf-tools' lbr.py module version 1.04  
 LBR samples: {total_cycles: 563681, IPs: {}, bad: 0, bogus: 111, total: 3754, events: {r20c4:ppp: 3753}, size: {max: 1348, avg: 257.0, min: 114}}  
 
@@ -36,4 +36,4 @@ count of                VECX-INT comp insts-class:         69   :   0.01% of ALL
 count of                         ALL instructions:     938470   : 100.00% of ALL  
 count of      indirect (call/jump) of >2GB offset:          0  
 count of     mispredicted indirect of >2GB offset:          0  
-#Global-stats-end    "  
+#Global-stats-end```  
