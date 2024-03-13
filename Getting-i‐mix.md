@@ -23,9 +23,9 @@ count of                         RET instructions:      20047   :   2.14% of ALL
 count of                        PUSH instructions:      64742   :   6.90% of ALL  
 count of                         POP instructions:      60693   :   6.47% of ALL  
 count of                  VZEROUPPER instructions:        677   :   0.07% of ALL  
-**count of                          JZ instructions:      67621   :   7.21% of ALL**  
-**count of                         JNZ instructions:      33799   :   3.60% of ALL**  
-**count of                         AND instructions:      22232   :   2.37% of ALL**  
+count of                          JZ instructions:      67621   :   7.21% of ALL  
+count of                         JNZ instructions:      33799   :   3.60% of ALL  
+count of                         AND instructions:      22232   :   2.37% of ALL  
 count of                         LOAD insts-class:     164119   :  17.49% of ALL  
 count of                        STORE insts-class:      58415   :   6.22% of ALL  
 count of                         LOCK insts-class:         67   :   0.01% of ALL  
