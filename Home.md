@@ -6,7 +6,7 @@ Just-In-Time support is experimental through the `JIT-profiling` branch.
 
 Follow the tips that do.py prints to screen on first run, e.g. a recent-enough perf tool is needed.
 
-## How to do profile a JIT workload?
+## Steps to profile a JIT workload
 1. [Java-only] get flags to include in your Java launcher
 `./do.py profile --tune :perf-jit:1 -s1 -pm 4`
 
