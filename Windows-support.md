@@ -3,10 +3,10 @@
 Windows does not have a tool like perf in Linux, but Intel VTune has a tool called SEP with a functionality similar to perf record and perf script in Linux, although this functionality is limited only to brstack using LBR.  
 The implementation of this functionality will be different based on the VTune version.
 
-First, download Intel OneAPI tool or VTune. If you have no concerns for the disk space, we recommended to install Intel One API tool, which includes all of Intel tools including Intel ICX compiler.
+First, download Intel OneAPI tool or VTune. If you have no concerns for the disk space, we recommended to install Intel One API tool, which includes all of Intel tools including Intel ICX compiler.  
 https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html
 
-If you have limited disk space, you can install only VTune from here.
+If you have limited disk space, you can install only VTune from here.  
 https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html
 
 
