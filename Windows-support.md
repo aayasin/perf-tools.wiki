@@ -44,7 +44,7 @@ $python gen_brstackinsn.py -i full_path\app.perf.data.script -a full_path\app.ex
 The output file is app.exe-c4000009.perf.script, a perf script output like file that perf-tools will use.  
 4000009 is sample after value (SAV), and this value is fixed at 400009 in sep.exe in VTune 2024.1, but VTune 2024.0 allows to change it. However, app.perf.data.script is created with a different SAV, you can add an option, -sav=value.
 
-**3. Process using do.py**
+**3. Processing using do.py**
 
 Run do.py on the .perf.script file using the process-win command:
 ```
