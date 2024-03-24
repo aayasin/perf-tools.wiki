@@ -17,7 +17,7 @@ $sep.exe -start -out app.tb7 -ec BR_INST_RETIRED.NEAR_TAKEN:PRECISE=YES:SA=40000
 
 If the OneAPI tool or VTune version is 2024.1, there is a newer option called -atype:  
 Check the capability of SEP for this option with the command below:  
-'$ sep -atypelist'
+`$ sep -atypelist`  
 The output of -atypelist should be like below. If you see hwpgo in the list, then you can run the later command, otherwise use the sep command above used for the 2024.0 version.  
 ```
 $sep -atypelist
