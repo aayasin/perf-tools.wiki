@@ -1,4 +1,4 @@
-1. Generating LBR brstack script in Windows using SEP
+**1. Generating LBR brstack script in Windows using SEP**
 
 Windows does not have a tool like perf in Linux, but Intel VTune has a tool called SEP with a functionality similar to perf record and perf script in Linux, although this functionality is limited only to brstack using LBR.  
 The implementation of this functionality will be different based on the VTune version.
@@ -33,7 +33,7 @@ $sep -start -out app.tb7 -atype hwpgo -lbr no_filter:usr -perf-script event,ip,b
 
 The output file from both sep commands is app.perf.data.script.  
 
-2. Genreating perf script output like file  
+**2. Genreating perf script output like file  **
 
 First, you'll need to clone this repository <add Yeongseon's repository here>, the main script is gen_brstackinsn.py.  
 To run gen_brstackinsn.py, you need the app.perf.data.script file from the previous step, app.exe, and its pdb file ready. If app.exe calls another dll file which does most of jobs, use the dll file instead of app.exe. both files used should be in the same directory.  
