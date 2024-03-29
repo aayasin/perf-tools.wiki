@@ -1,6 +1,6 @@
 Welcome to the perf-tools wiki!
 # JIT profiling
-Just-In-Time support is experimental through the `JIT-profiling` branch.
+Just-In-Time support is experimental through the [`JIT-profiling`](https://github.com/aayasin/perf-tools/tree/JIT-profiling) branch.
 * So far it is tested with Java (OpenJDK and Hotspot) and oneDNN.
 * JIT profiling is supported only in system-wide mode.
 
