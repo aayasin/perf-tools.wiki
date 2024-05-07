@@ -1,1 +1,1 @@
-For hyperlinked files, right-click the link and save the file with the name as it appear in the hyperlink.
+For hyperlinked files, right-click the link and save the file with the name as it appears in the hyperlink.
