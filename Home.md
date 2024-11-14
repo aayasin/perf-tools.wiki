@@ -1,6 +1,6 @@
 Welcome to the perf-tools wiki!
-# Trainings
-* [From Top-down Microarchitecture Analysis to Structured Performance Optimizations](https://github.com/user-attachments/files/17758413/Towards.Structured.Optimizations.-.Ahmad.Yasin.NANDA.2023.pptx). Ahmad Yasin, NANDA Workshop, Sep. 2023, DOI: 10.52843. [recording](https://doi.org/10.52843/cassyni.gtjvgt)
+# Training
+* [From Top-down Microarchitecture Analysis to Structured Performance Optimizations](https://github.com/user-attachments/files/17758437/Towards.Structured.Optimizations.Ahmad.Yasin.NANDA.2023.pptx). Ahmad Yasin, NANDA Workshop, Sep. 2023, DOI: 10.52843. [recording](https://doi.org/10.52843/cassyni.gtjvgt)
 * [Towards Structured SW Tuning - Ahmad Yasin, May 2022](https://github.com/user-attachments/files/17758391/Towards.Structured.SW.Tuning.-.Ahmad.Yasin.May.2022.pptx)
 
 # JIT profiling
