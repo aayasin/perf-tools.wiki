@@ -45,5 +45,6 @@ Make sure your workload is still running once do.py returns.
 
 # Related pages
 [Yasin's publications](https://sites.google.com/site/analysismethods/yasin-pubs)
+
 [github.com/intel/perfmon](https://github.com/intel/perfmon/tree/main)
 
