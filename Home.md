@@ -39,5 +39,11 @@ Make sure your workload is still running once do.py returns.
 [Instruction mixes](https://github.com/aayasin/perf-tools/wiki/Getting-i%E2%80%90mix)
 
 [Windows support](https://github.com/aayasin/perf-tools/wiki/Windows-support)
+
 # Useful workloads
 [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
+
+# Related pages
+[Yasin's publications](https://sites.google.com/site/analysismethods/yasin-pubs)
+[github.com/intel/perfmon](https://github.com/intel/perfmon/tree/main)
+
