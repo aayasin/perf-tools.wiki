@@ -48,3 +48,4 @@ Make sure your workload is still running once do.py returns.
 
 [github.com/intel/perfmon](https://github.com/intel/perfmon/tree/main)
 
+[Pyramid of Platform Analysis and Optimizations](https://www.linkedin.com/posts/activity-6979890579073560576-IGsS/)
