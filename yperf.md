@@ -5,7 +5,7 @@ It is an automated rather quick implementation of the [From Top-down Microarchit
 # Demo
 ![perf-tools yperf demo](https://github.com/user-attachments/assets/ae7ec87f-43e3-4211-8e6a-7ae8aa5c3ebb)
 
-## Command lines
+Command lines used in the demo:
 
     cd /path/to/perf-tools
     make tramp3d-v4
