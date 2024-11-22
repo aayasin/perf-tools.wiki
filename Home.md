@@ -40,7 +40,10 @@ Make sure your workload is still running once do.py returns.
 
 [Windows support](https://github.com/aayasin/perf-tools/wiki/Windows-support)
 
-# Useful workloads
+# Useful tools
+## profilers
+[scalene](https://github.com/plasma-umass/scalene)
+## workloads
 [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
 
 # Related pages
