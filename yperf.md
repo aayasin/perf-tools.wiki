@@ -1,4 +1,4 @@
-`yperf` profiles, analyzes profiling data and advises for SW optimization of your workload in one-shot (a single profiling run).
+`yperf` profiles, analyzes profiling data and auto-advises for SW optimization of your workload in single pass.
 
 It is an automated rather quick implementation of the [From Top-down Microarchitecture Analysis to Structured Performance Optimizations](https://github.com/user-attachments/files/17758437/Towards.Structured.Optimizations.Ahmad.Yasin.NANDA.2023.pptx) idea.
 
@@ -7,6 +7,20 @@ It is an automated rather quick implementation of the [From Top-down Microarchit
 It guides developers toward relevant optimizations that can address the bottleneck at hand, leveraging in-depth analysis. And the best part? It's all automated! 
 
 📊 While this a proof-of-concept, this initial version supports seven popular software optimizations that span four distinct performance bottlenecks.
+
+Supported SW optimizations include:
+* De-virtualization of indirect branches
+* If-conversion to Conditional Moves
+* Employing a Profile-Guided Optimizer like BOLT or autoFDO, if applicable 
+* Loop Unrolling
+* Code Alignment
+
+The following performance bottlenecks are covered:
+* ‏Mispredictions
+* Big Code
+* Instructions Fetch BW (or throughput)
+* Cache Memory Bandwidth
+
 
 # Demo
 ![perf-tools yperf demo](https://github.com/user-attachments/assets/ae7ec87f-43e3-4211-8e6a-7ae8aa5c3ebb)
