@@ -1,4 +1,4 @@
-`yperf` profiles, analyzes profiling data and auto-advises for SW optimization of your workload in single pass.
+`yperf` profiles, analyzes profiling data and auto-advises for SW optimization in a single pass on your workload.
 
 It is an automated rather quick implementation of the [From Top-down Microarchitecture Analysis to Structured Performance Optimizations](https://github.com/user-attachments/files/17758437/Towards.Structured.Optimizations.Ahmad.Yasin.NANDA.2023.pptx) idea.
 
@@ -16,10 +16,10 @@ Supported SW optimizations include:
 * Code Alignment
 
 The following performance bottlenecks are covered:
-* ‏Mispredictions
-* Big Code
-* Instructions Fetch BW (or throughput)
-* Cache Memory Bandwidth
+* ‏`Mispredictions`
+* `Big Code`
+* `Instructions Fetch BW` (or throughput)
+* `Cache Memory Bandwidth`
 
 
 # Demo
@@ -27,9 +27,9 @@ The following performance bottlenecks are covered:
 
 Command lines used in the demo:
 
-    git clone --recurse-submodules https://github.com/aayasin/perf-tools
+    git clone --recurse-submodules https://github.com/aayasin/perf-tools /path/to/perf-tools
     cd /path/to/perf-tools
     make tramp3d-v4
-    ./yperf record --clang++ -w -std=gnu++11 tramp3d-v4.cpp -o tramp3d-v4
-    ./yperf report --clang++ -w -std=gnu++11 tramp3d-v4.cpp -o tramp3d-v4
+    ./yperf record -- clang++ -w -std=gnu++11 tramp3d-v4.cpp -o tramp3d-v4
+    ./yperf report -- clang++ -w -std=gnu++11 tramp3d-v4.cpp -o tramp3d-v4
     ./yperf advise
