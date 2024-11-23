@@ -11,7 +11,7 @@ It guides developers toward relevant optimizations that can address the bottlene
 Supported SW optimizations include:
 * De-virtualization of indirect branches
 * If-conversion to Conditional Moves
-* Employing a Profile-Guided Optimizer like BOLT or autoFDO, if applicable 
+* Employing a Profile-Guided Optimizer like [BOLT](https://github.com/llvm/llvm-project/tree/main/bolt) or [autoFDO](https://github.com/google/autofdo), if applicable 
 * Loop Unrolling
 * Code Alignment
 
