@@ -7,6 +7,7 @@ It is an automated rather quick implementation of the [From Top-down Microarchit
 
 Command lines used in the demo:
 
+    git clone --recurse-submodules https://github.com/aayasin/perf-tools
     cd /path/to/perf-tools
     make tramp3d-v4
     ./yperf record --clang++ -w -std=gnu++11 tramp3d-v4.cpp -o tramp3d-v4
