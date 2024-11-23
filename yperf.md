@@ -2,6 +2,12 @@
 
 It is an automated rather quick implementation of the [From Top-down Microarchitecture Analysis to Structured Performance Optimizations](https://github.com/user-attachments/files/17758437/Towards.Structured.Optimizations.Ahmad.Yasin.NANDA.2023.pptx) idea.
 
+# How does it work? 
+`yperf` profiles a workload on Intel Xeon - Sapphire Rapids or newer recommended, maps metrics to source/machine code, and advises on how to speed up critical hotspots.
+It guides developers toward relevant optimizations that can address the bottleneck at hand, leveraging in-depth analysis. And the best part? It's all automated! 
+
+📊 While this a proof-of-concept, this initial version supports seven popular software optimizations that span four distinct performance bottlenecks.
+
 # Demo
 ![perf-tools yperf demo](https://github.com/user-attachments/assets/ae7ec87f-43e3-4211-8e6a-7ae8aa5c3ebb)
 
