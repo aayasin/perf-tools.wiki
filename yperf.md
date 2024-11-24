@@ -6,7 +6,7 @@ It is an automated rather quick implementation of the [From Top-down Microarchit
 `yperf` profiles a workload on Intel Xeon - Sapphire Rapids or newer recommended, maps metrics to source/machine code, and advises on how to speed up critical hotspots.
 It guides developers toward relevant optimizations that can address the bottleneck at hand, leveraging in-depth analysis. And the best part? It's all automated! 
 
-📊 While this a proof-of-concept, this initial version supports seven popular software optimizations that span four distinct performance bottlenecks.
+📊 While this a proof-of-concept, this initial version supports 8 popular software optimizations that span four distinct performance bottlenecks.
 
 Supported SW optimizations include:
 * De-virtualization of indirect branches
@@ -14,6 +14,7 @@ Supported SW optimizations include:
 * Employing a Profile-Guided Optimizer like [BOLT](https://github.com/llvm/llvm-project/tree/main/bolt) or [autoFDO](https://github.com/google/autofdo), if applicable 
 * Loop Unrolling
 * Code Alignment
+* Function Inlining
 
 The following performance bottlenecks are covered:
 * ‏`Mispredictions`
