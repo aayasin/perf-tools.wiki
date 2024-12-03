@@ -43,6 +43,7 @@ Make sure your workload is still running once do.py returns.
 # Useful tools
 ## profilers
 [perf](https://www.brendangregg.com/perf.html)
+
 [scalene](https://github.com/plasma-umass/scalene), [coz](https://github.com/plasma-umass/coz)
 ## workloads
 [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
