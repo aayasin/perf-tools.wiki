@@ -45,9 +45,13 @@ Make sure your workload is still running once do.py returns.
 [perf](https://www.brendangregg.com/perf.html)
 
 [scalene](https://github.com/plasma-umass/scalene), [coz](https://github.com/plasma-umass/coz)
+
+[VTune](https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide)
 ## workloads
 [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
 
+## resources
+[Multicore Performance Scalability via VTune (whitepaper)](https://www.qtsoftware.de/vertrieb/case/Measure%20Application%20Performance%20Scalability_v3.pdf)
 # Related pages
 [Yasin's publications](https://sites.google.com/site/analysismethods/yasin-pubs)
 
