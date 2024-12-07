@@ -54,6 +54,9 @@ Make sure your workload is still running once do.py returns.
 
 ## resources
 [Multicore Performance Scalability via VTune (whitepaper)](https://www.qtsoftware.de/vertrieb/case/Measure%20Application%20Performance%20Scalability_v3.pdf)
+
+[Performance Analysis and Tuning on Modern CPUs (book by Denis Bakhvalov)](https://github.com/dendibakh/perf-book/releases/tag/2.0_release)
+
 # Related pages
 [Yasin's publications](https://sites.google.com/site/analysismethods/yasin-pubs)
 
