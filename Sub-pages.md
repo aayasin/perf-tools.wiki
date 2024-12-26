@@ -40,3 +40,31 @@ count of      indirect (call/jump) of >2GB offset:          0
 count of     mispredicted indirect of >2GB offset:          0  
 #Global-stats-end  
 ```
+
+# JIT-profiling
+
+Just-In-Time support is integrated to the master branch.
+* So far it is tested with Java (OpenJDK and Hotspot) and oneDNN.
+* JIT profiling is supported only in system-wide mode.
+
+Follow the tips that do.py prints to screen on first run, e.g. a recent-enough perf tool is needed.
+
+## Steps to profile a JIT workload
+1. [Java-only] get flags to include in your Java launcher
+`./do.py profile --tune :perf-jit:1 -s1 -pm 4`
+
+This should quickly return while printing something like:
+
+    INFO: system-wide profiling.
+    INFO: JIT profiling: if Java; make sure JVM was started with '-XX:+PreserveFramePointer -agentpath:/usr/lib/linux-tools/5.19.0-40-generic/libperf-jvmti.so'.
+
+2. Start your workload when passing flags from step 1 to your JVM. Once it is in steady-state;
+3. Collect profiles using:
+`do.py profile -s10 -o my-workload --tune :perf-jit:1 :help:0 --perf /path/to/recent/perf --mode profile`
+
+This step will collect multiple profiles, each is 10-seconds long.
+Make sure your workload is still running once do.py returns.
+
+4. Process using:
+`do.py profile -s10 -o my-workload --tune :perf-jit:1 :help:0 --perf /path/to/recent/perf --mode process`
+
