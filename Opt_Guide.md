@@ -32,3 +32,40 @@ PMU Events
 * Timed PEBS: New Retire Latency field for all precise samples. 
 
 Refer to https://perfmon-events.intel.com/ for programming details of performance monitoring events.
+
+
+# Performance Metrics
+
+## Background
+Starting Architectural PerfMon Version 5 (Ice Lake), the Intel P-Core PMU provides built-in support for the top levels metrics of the [Top-down Microarchitecture Analysis](http://bit.ly/tma-ispass14) (TMA) method.
+These metrics are always available to cross-validate telemetries, freeing general purpose
+counters to count other events in high counter utilization scenarios. 
+
+A new MSR called PERF_METRICS reports the metrics directly. This register exposes four (or eight) TMA Level 1 (and Level 2) metrics. 
+Each metric field is an 8-bit integer fraction of 255.
+
+Backend Bound | Frontend Bound | Bad Speculation | Retiring
+------------- | -------------- | --------------- | --------
+Bits 31 .. 24 | 23 ..16 | 15 .. 8 | 7 .. 0
+
+Memory Bound | Fetch Latency | Branch Mispredicts | Heavy Operations
+------------- | -------------- | --------------- | --------
+Bits 63 .. 56 | 55 ..48 | 47 .. 40 | 39 .. 32
+
+Software can check the availability of the PERF_METRICS feature using IA32_PERF_CAPABILITIES.PERF_METRICS_AVAILABLE.
+
+## Sampling with PERF_METRICS
+Fixed counter 3 and PERF_METRICS can be used in Event-Based-Counting (EBC) mode. This needs to be carefully done per the sampling period (in Linux perf terms). Sampling period is also called Sample-After-Value (SAV) by Intel tools.
+
+Example pseudo code:
+
+Assume Fixed counter 3 has just overflowed (IA32_PERF_GLOBAL_STATUS[bit 35] is set)
+
+1. Globally stop all counters
+1. WRMSR +SAV (positive period value) to Fixed counter 3
+1. RDPMC for PERF_METRICS and log them at the Instruction Pointer of this sample
+1. WRMSR -SAV (negative period value) to Fixed counter 3
+1. WRMSR of zero to (clear) PERF_METRICS. This step may be lumped with step 3 if IA32_PERF_CAPABILITIES.RDPMC_METRICS_CLEAR is set
+1. Globally resume all counters
+1. ...
+1. IRET
