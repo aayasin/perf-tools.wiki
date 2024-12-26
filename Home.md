@@ -35,8 +35,8 @@ Make sure your workload is still running once do.py returns.
 `do.py profile -s10 -o my-workload --tune :perf-jit:1 :help:0 --perf /path/to/recent/perf --mode process`
 
 
-# Sub-pages
-[Instruction mixes](https://github.com/aayasin/perf-tools/wiki/Getting-i%E2%80%90mix)
+# [Sub-pages](https://github.com/aayasin/perf-tools/wiki/Sub-pages)
+[Instruction mixes](https://github.com/aayasin/perf-tools/wiki/Sub-pages#Instruction-mixes)
 
 [Windows support](https://github.com/aayasin/perf-tools/wiki/Windows-support)
 
