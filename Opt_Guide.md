@@ -37,7 +37,8 @@ Refer to https://perfmon-events.intel.com/ for programming details of performanc
 # Performance Metrics
 
 ## Background
-Starting Architectural PerfMon Version 5 (Ice Lake), the Intel P-Core PMU provides built-in support for the top levels metrics of the [Top-down Microarchitecture Analysis](http://bit.ly/tma-ispass14) (TMA) method.
+Starting with Arch PerfMon Version 5 (Ice Lake), the Intel P-Core PMU provides built-in support for the top levels metrics of the
+[Top-down Microarchitecture Analysis](http://bit.ly/tma-ispass14) (TMA) method.
 These metrics are always available to cross-validate telemetries, freeing general purpose
 counters to count other events in high counter utilization scenarios. 
 
@@ -52,7 +53,8 @@ Memory Bound | Fetch Latency | Branch Mispredicts | Heavy Operations
 ------------- | -------------- | --------------- | --------
 Bits 63 .. 56 | 55 ..48 | 47 .. 40 | 39 .. 32
 
-Software can check the availability of the PERF_METRICS feature using IA32_PERF_CAPABILITIES.PERF_METRICS_AVAILABLE.
+Software can check the availability of the PERF_METRICS feature using IA32_PERF_CAPABILITIES.PERF_METRICS_AVAILABLE. For details, refer to the **Performance Monitoring** chapter of the **Intel® 64 and IA-32 Architectures Software Developer’s Manual, Volume 3**; name the sub-section for your
+processor under **21.3 Performance Monitoring (Intel® Core™ Processors and Intel® Xeon® Processors)**.
 
 ## Sampling with PERF_METRICS
 Fixed counter 3 and PERF_METRICS can be used in Event-Based-Counting (EBC) mode. This needs to be carefully done per the sampling period (in Linux perf terms). Sampling period is also called Sample-After-Value (SAV) by Intel tools.
