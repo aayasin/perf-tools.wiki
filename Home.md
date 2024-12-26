@@ -15,6 +15,8 @@ Welcome to the perf-tools wiki!
 
 [Windows support](https://github.com/aayasin/perf-tools/wiki/Sub-pages#Windows-support)
 
+[Retire-Latency DB](https://github.com/aayasin/perf-tools/wiki/Sub-pages#generating-retire-latency-db)
+
 # Useful tools
 ## profilers
 [Intel PCM](https://github.com/intel/pcm)
