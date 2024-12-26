@@ -13,7 +13,7 @@ Welcome to the perf-tools wiki!
 
 [JIT profiling](https://github.com/aayasin/perf-tools/wiki/Sub-pages#JIT-profiling)
 
-[Windows support](https://github.com/aayasin/perf-tools/wiki/Windows-support)
+[Windows support](https://github.com/aayasin/perf-tools/wiki/Sub-pages#Windows-support)
 
 # Useful tools
 ## profilers
