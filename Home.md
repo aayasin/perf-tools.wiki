@@ -19,9 +19,7 @@ Welcome to the perf-tools wiki!
 
 # Useful tools
 ## profilers
-[Granulate/gProfiler](https://github.com/Granulate/gprofiler)
-
-[Intel PCM](https://github.com/intel/pcm)
+[Intel PCM](https://github.com/intel/pcm) [Granulate/gProfiler](https://github.com/Granulate/gprofiler)
 
 [perf](https://www.brendangregg.com/perf.html)
 
