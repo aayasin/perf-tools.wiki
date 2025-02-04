@@ -48,6 +48,8 @@ Stop server: `killall clickhouse`
 [Performance Analysis and Tuning on Modern CPUs (book by Denis Bakhvalov)](https://github.com/dendibakh/perf-book/releases/tag/2.0_release)
 
 ## frameworks
+[eBPF](https://www.brendangregg.com/ebpf.html)
+
 [GWP](https://research.google/pubs/google-wide-profiling-a-continuous-profiling-infrastructure-for-data-centers/)
 
 [Strobelight](https://engineering.fb.com/2025/01/21/production-engineering/strobelight-a-profiling-service-built-on-open-source-technology/)
