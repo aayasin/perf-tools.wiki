@@ -49,7 +49,9 @@ Stop server: `killall clickhouse`
 
 ## frameworks
 [eBPF](https://www.brendangregg.com/ebpf.html)
+
 [Google/benchmark](https://github.com/google/benchmark) - a microbenchmarking library for small C++ code snippets (incl. runtime complexity)
+
 [GWP](https://research.google/pubs/google-wide-profiling-a-continuous-profiling-infrastructure-for-data-centers/)
 
 [Strobelight](https://engineering.fb.com/2025/01/21/production-engineering/strobelight-a-profiling-service-built-on-open-source-technology/)
