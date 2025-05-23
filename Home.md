@@ -47,6 +47,8 @@ Stop server: `killall clickhouse`
 
 [Performance Analysis and Tuning on Modern CPUs (book by Denis Bakhvalov)](https://github.com/dendibakh/perf-book/releases/tag/2.0_release)
 
+### useful articles
+[IPC is to CPU% What Milk is to Cinnamon Toast Crunch](https://www.jabperf.com/ipc-is-to-cpu-what-milk-is-to-cinnamon-toast-crunch/)
 ## frameworks
 [eBPF](https://www.brendangregg.com/ebpf.html)
 
